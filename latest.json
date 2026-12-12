@@ -1,8 +1,8 @@
 {
-    "versionCode":  56,
-    "versionName":  "1.13.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.13.0/FiestaDrive-v1.13.0.apk",
-    "sha256":  "A366EBDD372C926F25D8BC7ACFD13EEECE42DCEBBAE1A66F6B77FD2E956F36A0",
+    "versionCode":  57,
+    "versionName":  "1.14.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.14.0/FiestaDrive-v1.14.0.apk",
+    "sha256":  "7C43FBC6C98E10A61B6C9C95645D32C29712C9393467BC2451E3A71505FB6AFE",
     "minSdk":  23,
-    "notes":  "Novos estilos de Home em Configurar \u003e Home \u003e Estilo da Home: Audi MMI (preto, ícones finos) e Performance (inspirada no Focus RS e no Fiesta ST), com foto de estúdio do New Fiesta Style 2017, conta-giros, modos Normal, Sport e Pista, escolha de carros Ford e botões de Equalizador e Volante. Nova cor de destaque Azul; vermelho, branco, verde e as demais continuam em Cores."
+    "notes":  "Home Performance sem OBD: velocímetro de 0 a 210 km/h pelo GPS, com a máxima da viagem, e Distância, Tempo e Média no lugar de temperatura, bateria e combustível. Indicador GPS no topo. Volante e Equalizador na barra lateral. Todos os menus seguem o visual Performance quando ele está ativo, e os carros aparecem recortados, sem fundo."
 }

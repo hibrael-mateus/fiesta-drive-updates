@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  56,
-    "versionName":  "1.13.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.13.0/FiestaDrive-v1.13.0.apk",
-    "sha256":  "A366EBDD372C926F25D8BC7ACFD13EEECE42DCEBBAE1A66F6B77FD2E956F36A0",
+    "versionCode":  57,
+    "versionName":  "1.14.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.14.0/FiestaDrive-v1.14.0.apk",
+    "sha256":  "7C43FBC6C98E10A61B6C9C95645D32C29712C9393467BC2451E3A71505FB6AFE",
     "minSdk":  23,
-    "notes":  "Novos estilos de Home em Configurar \u003e Home \u003e Estilo da Home: Audi MMI (preto, ícones finos) e Performance (inspirada no Focus RS e no Fiesta ST), com foto de estúdio do New Fiesta Style 2017, conta-giros, modos Normal, Sport e Pista, escolha de carros Ford e botões de Equalizador e Volante. Nova cor de destaque Azul; vermelho, branco, verde e as demais continuam em Cores.",
+    "notes":  "Home Performance sem OBD: velocímetro de 0 a 210 km/h pelo GPS, com a máxima da viagem, e Distância, Tempo e Média no lugar de temperatura, bateria e combustível. Indicador GPS no topo. Volante e Equalizador na barra lateral. Todos os menus seguem o visual Performance quando ele está ativo, e os carros aparecem recortados, sem fundo.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "GUp2guakyYjegPbEvr7EF7pQEKqEOmt/rp9AgEqNXnnpCtiDLsbrDh+MueNNivZkKIrMI+wKfWZXAADi1TCqsj+Xk9t2kdF4uaV346eChhYwfuN3q2rCDRgqCOPX+1gzRO3FeRW+l3drAoO1CmLbctUGUq5gPgnIjru3a0bR/5jHb4ODhsKr8M5F4+49dus8TxA5cFKGewphmP16S27GxwNjUmcxQX36kP47sySC6LMBMNyyGh3vrbFMiIhjGaESNFsSulSvtQWNDtr2W1UYBG2ptNVRWozE52uJerZn9O9m04SmbFHxd6WtfxtktElmLVVq7qs/4S5ky4THOFKx0w=="
+    "signature":  "kII9zT87qRa/nQ99I6/XlwSO7ELGKQ3mTPqIRIDFVpBa1WF/I2VLp7tIsASAF6urIXEa+7MoGzTr52cbsZN3DS8PpPnU3RbBmWMmJk8/oqndhie1Ko+6fketviILQq4wOBCIG0cTKaIujzO7jXl0FD2OY6S+EIJ/RocRUTie2NMLen9hBo+jst+UAyjaAgZawy6yRXhDySz/A/t3SFU/ncgJDrEuFxeoyLXPIfe9FqdibQYGjMzXxKklEVeNpdA84P4L4Aflt2WMicDP8GX+dGnhwR4irGmBlK6uraGqUQTxqJf13450CHtpZVWhHV8+zFCSbC0xO3u5amrx4/15zg=="
 }
