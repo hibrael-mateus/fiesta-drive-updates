@@ -1,8 +1,8 @@
 {
-    "versionCode":  57,
-    "versionName":  "1.14.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.14.0/FiestaDrive-v1.14.0.apk",
-    "sha256":  "7C43FBC6C98E10A61B6C9C95645D32C29712C9393467BC2451E3A71505FB6AFE",
+    "versionCode":  58,
+    "versionName":  "1.14.1",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.14.1/FiestaDrive-v1.14.1.apk",
+    "sha256":  "3184C0261FCA324E879480FD70FDD9DC21A991B54C2327B003334EEAD9113139",
     "minSdk":  23,
-    "notes":  "Home Performance sem OBD: velocímetro de 0 a 210 km/h pelo GPS, com a máxima da viagem, e Distância, Tempo e Média no lugar de temperatura, bateria e combustível. Indicador GPS no topo. Volante e Equalizador na barra lateral. Todos os menus seguem o visual Performance quando ele está ativo, e os carros aparecem recortados, sem fundo."
+    "notes":  "Viagem automática: começa sozinha acima de 10 km/h e termina após 10 minutos parado. Distância mais precisa, somando cada leitura do GPS, e média calculada só com o carro andando. A Home mostra Distância, Tempo e Média sem precisar iniciar a viagem."
 }
