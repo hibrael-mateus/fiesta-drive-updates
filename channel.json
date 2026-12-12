@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  55,
-    "versionName":  "1.12.2",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.12.2/FiestaDrive-v1.12.2.apk",
-    "sha256":  "76D61109C2255E0234CA904C381523F7F97520FF8096A75A4EF9470A9098D86D",
+    "versionCode":  56,
+    "versionName":  "1.13.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.13.0/FiestaDrive-v1.13.0.apk",
+    "sha256":  "A366EBDD372C926F25D8BC7ACFD13EEECE42DCEBBAE1A66F6B77FD2E956F36A0",
     "minSdk":  23,
-    "notes":  "Tocando agora agora mostra também a música do Bluetooth da central (título e artista), além do Android Auto e de apps com sessão de mídia. Botões anterior, play/pausa e próxima na faixa da Home. Acesso em Configurar \u003e Home e barra \u003e Tocando agora. Não inclui Android Auto próprio.",
+    "notes":  "Novos estilos de Home em Configurar \u003e Home \u003e Estilo da Home: Audi MMI (preto, ícones finos) e Performance (inspirada no Focus RS e no Fiesta ST), com foto de estúdio do New Fiesta Style 2017, conta-giros, modos Normal, Sport e Pista, escolha de carros Ford e botões de Equalizador e Volante. Nova cor de destaque Azul; vermelho, branco, verde e as demais continuam em Cores.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "ohIrVStpAhCNQH92SqqJUqhCt9op/IvhMA3wgt7+kMpvCaEVpxuR7xUqZs6ktBL4FZGYxkaJFDP/JGtVNYtWLYNeehsu2waHU652qZ7TSD9wYkpLh4AbOqK4zwooPMkoQkbQc34I/gbHvObDvNPPDu+shebhOF5ylwro2B/Tdre1VwVwxF+oDyIiHpT3mkhazwW25sPB9SoQkF+TdyOupHXulCafeL73pcDK5aqKRj5pL5iYT73JHCU5P3Ne8n+TcuOsPYJjh6uij+Jt2SxZOWwsUie+kFwgOA4ut1IrkAAjCg2jQkh0okMTwHhWFEXkKYsp+iXdpwwDGCJRFqrbAA=="
+    "signature":  "GUp2guakyYjegPbEvr7EF7pQEKqEOmt/rp9AgEqNXnnpCtiDLsbrDh+MueNNivZkKIrMI+wKfWZXAADi1TCqsj+Xk9t2kdF4uaV346eChhYwfuN3q2rCDRgqCOPX+1gzRO3FeRW+l3drAoO1CmLbctUGUq5gPgnIjru3a0bR/5jHb4ODhsKr8M5F4+49dus8TxA5cFKGewphmP16S27GxwNjUmcxQX36kP47sySC6LMBMNyyGh3vrbFMiIhjGaESNFsSulSvtQWNDtr2W1UYBG2ptNVRWozE52uJerZn9O9m04SmbFHxd6WtfxtktElmLVVq7qs/4S5ky4THOFKx0w=="
 }

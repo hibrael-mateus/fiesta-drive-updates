@@ -1,8 +1,8 @@
 {
-    "versionCode":  55,
-    "versionName":  "1.12.2",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.12.2/FiestaDrive-v1.12.2.apk",
-    "sha256":  "76D61109C2255E0234CA904C381523F7F97520FF8096A75A4EF9470A9098D86D",
+    "versionCode":  56,
+    "versionName":  "1.13.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.13.0/FiestaDrive-v1.13.0.apk",
+    "sha256":  "A366EBDD372C926F25D8BC7ACFD13EEECE42DCEBBAE1A66F6B77FD2E956F36A0",
     "minSdk":  23,
-    "notes":  "Tocando agora agora mostra também a música do Bluetooth da central (título e artista), além do Android Auto e de apps com sessão de mídia. Botões anterior, play/pausa e próxima na faixa da Home. Acesso em Configurar \u003e Home e barra \u003e Tocando agora. Não inclui Android Auto próprio."
+    "notes":  "Novos estilos de Home em Configurar \u003e Home \u003e Estilo da Home: Audi MMI (preto, ícones finos) e Performance (inspirada no Focus RS e no Fiesta ST), com foto de estúdio do New Fiesta Style 2017, conta-giros, modos Normal, Sport e Pista, escolha de carros Ford e botões de Equalizador e Volante. Nova cor de destaque Azul; vermelho, branco, verde e as demais continuam em Cores."
 }
