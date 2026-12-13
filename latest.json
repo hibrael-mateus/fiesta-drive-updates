@@ -1,8 +1,8 @@
 {
-    "versionCode":  58,
-    "versionName":  "1.14.1",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.14.1/FiestaDrive-v1.14.1.apk",
-    "sha256":  "3184C0261FCA324E879480FD70FDD9DC21A991B54C2327B003334EEAD9113139",
+    "versionCode":  59,
+    "versionName":  "1.15.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.0/FiestaDrive-v1.15.0.apk",
+    "sha256":  "0B564FEA88133CBF5C310B965655A4AF5FBCCE6229FDD1567FF084C0EE7348BF",
     "minSdk":  23,
-    "notes":  "Viagem automática: começa sozinha acima de 10 km/h e termina após 10 minutos parado. Distância mais precisa, somando cada leitura do GPS, e média calculada só com o carro andando. A Home mostra Distância, Tempo e Média sem precisar iniciar a viagem."
+    "notes":  "A viagem automática agora começa e termina sozinha mesmo com o ZLINK ou o rádio na frente, e não é enganada por picos do GPS com o carro parado."
 }
