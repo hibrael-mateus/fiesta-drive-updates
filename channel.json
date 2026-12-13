@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  59,
-    "versionName":  "1.15.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.0/FiestaDrive-v1.15.0.apk",
-    "sha256":  "0B564FEA88133CBF5C310B965655A4AF5FBCCE6229FDD1567FF084C0EE7348BF",
+    "versionCode":  60,
+    "versionName":  "1.15.1",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.1/FiestaDrive-v1.15.1.apk",
+    "sha256":  "E5ABDCF336B77D7B8DECA4BDA5A1883B9EE71FF09580041918C6B3FD999CCF8C",
     "minSdk":  23,
-    "notes":  "A viagem automática agora começa e termina sozinha mesmo com o ZLINK ou o rádio na frente, e não é enganada por picos do GPS com o carro parado.",
+    "notes":  "O atalho Telefone agora usa o ícone de Bluetooth e abre o app de telefone da própria central, que pareia o celular. Viagem automática também com o ZLINK ou o rádio na frente.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "Ez0KMfrzRZAWegWNHsuv36viUsk8wkSbMxmQN6LVLzVxzIey1dA+rf2EZD/DsE+s3blOPkhVY33H5wZoXOzPIOJIE3G1+Gpw68iRqPzYNNFwCx10dafaAWP+OhKilnU99BCipm4E3d5Gj2Kb7mgpe7IOWJE3Lr8rKOcE6mFxo4Hv2y7id4bgZkdljFVsutpzLHvEQUuWhizbhw1ljVdYaRhUcMCZJhtEJEX5yva+ZfWgdVHR4HxHyWLFEWJ9kWiJoH4d9I0PaWY2SXOB1BoE5Rt65yote7sAM5mVFTWAmaimzQxSvNhGiX/IVPEYWJfrPPZcmtVkq0RK0ZdB2xopsg=="
+    "signature":  "axfwuaIaxiutoltKBIEZlVOaZlokRQX509ykTe0DZ92Hfcbiwp7kzm+7ZfSmZU4j+pY31+L6X4Q/AXOTaKW9Hnf3tPmn3O67RHVCkxSTI7xLBVDKdmF+xJz+y80Bjirg5GKs6u/Mn292xYlVbI3+pQPCV9aTYYjqwLY8zXbsnvJcwxh3UKqTJ6YJ4iXB8Jrw/BS8yuNv5dUmK41Nv1RrJ7TOnoz/KG7QMixepJbMM/cDTdVU5S27uQG6uU4ZpXJmdFcyvIRJA3qAz6X/N3xnIuXUJe7OLrNDBwhXWBg/Pr28/d4/onHPzJhkQmSAMwMtpLF240NGe4klthVzC19tFw=="
 }

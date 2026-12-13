@@ -1,8 +1,8 @@
 {
-    "versionCode":  59,
-    "versionName":  "1.15.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.0/FiestaDrive-v1.15.0.apk",
-    "sha256":  "0B564FEA88133CBF5C310B965655A4AF5FBCCE6229FDD1567FF084C0EE7348BF",
+    "versionCode":  60,
+    "versionName":  "1.15.1",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.1/FiestaDrive-v1.15.1.apk",
+    "sha256":  "E5ABDCF336B77D7B8DECA4BDA5A1883B9EE71FF09580041918C6B3FD999CCF8C",
     "minSdk":  23,
-    "notes":  "A viagem automática agora começa e termina sozinha mesmo com o ZLINK ou o rádio na frente, e não é enganada por picos do GPS com o carro parado."
+    "notes":  "O atalho Telefone agora usa o ícone de Bluetooth e abre o app de telefone da própria central, que pareia o celular. Viagem automática também com o ZLINK ou o rádio na frente."
 }
