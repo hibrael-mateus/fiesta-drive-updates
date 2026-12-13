@@ -1,8 +1,8 @@
 {
-    "versionCode":  60,
-    "versionName":  "1.15.1",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.1/FiestaDrive-v1.15.1.apk",
-    "sha256":  "E5ABDCF336B77D7B8DECA4BDA5A1883B9EE71FF09580041918C6B3FD999CCF8C",
+    "versionCode":  61,
+    "versionName":  "1.15.2",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.2/FiestaDrive-v1.15.2.apk",
+    "sha256":  "6122BB4593947821C16C3B5EF91DCB970BAF55E874F872CD2D2FA58B936090FC",
     "minSdk":  23,
-    "notes":  "O atalho Telefone agora usa o ícone de Bluetooth e abre o app de telefone da própria central, que pareia o celular. Viagem automática também com o ZLINK ou o rádio na frente."
+    "notes":  "Modo Sport em vermelho, com layout próprio: velocímetro à esquerda e carro recortado à direita. Ícones modernos e em cor viva na barra lateral. Cores de destaque da Home Performance mais vivas. Volume da Home de 0 a 40: os botões − e + mudam o volume real da central. Número do volume não cobre mais as barras."
 }
