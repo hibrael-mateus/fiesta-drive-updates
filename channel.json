@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  61,
-    "versionName":  "1.15.2",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.15.2/FiestaDrive-v1.15.2.apk",
-    "sha256":  "6122BB4593947821C16C3B5EF91DCB970BAF55E874F872CD2D2FA58B936090FC",
+    "versionCode":  62,
+    "versionName":  "1.16.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.16.0/FiestaDrive-v1.16.0.apk",
+    "sha256":  "32D600098E896E14B8576B1CCEAF74A7B7C478DDD28B418E6C2AABF4B9538C6C",
     "minSdk":  23,
-    "notes":  "Modo Sport em vermelho, com layout próprio: velocímetro à esquerda e carro recortado à direita. Ícones modernos e em cor viva na barra lateral. Cores de destaque da Home Performance mais vivas. Volume da Home de 0 a 40: os botões − e + mudam o volume real da central. Número do volume não cobre mais as barras.",
+    "notes":  "Fundo preto com o emblema ST original. Rádio em tela própria: estação, busca, banda AM/FM e memórias, sem o fundo azul. Ajustes da central no launcher (Configurar \u003e Sistema): bipe, luz das teclas, freio de mão, silenciar e inverter câmera na ré. Tocando agora sem Not Provided.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "Ssal6aREiJ8hf779C0fR0xLIOPwat9PfkOQTnRS+RZmP9dFNEo7Nd/0aB/8XnoehwF3n+I6RA17VT9T5yzI6nxy3dN4q2HaBpYeyY2usPPsDzs0tN770JBpGr8bUzNsuTnql7YeYJmfk/z0I28b0ijj0Tl3ux8Gpj+ZmdM+EfIFkEr7lwZM8y0p26SoIN0aBD/Qpo+IfoOzbOnzn8vEwGTro0KIfj8S7S4ydZcfTDlhNc35Eg+lVO7ZlkXSA/swe93zQjQwdekqupUGPMUUoiOkqzidvREu1EpLncCbjkz7SZ32ORVPmtYnTJM8rWAFEYKU/XJjzERsrUdXFvvrX6g=="
+    "signature":  "dzvFo4Zblx2TKLBX23LIlgUsuZp1vrdKQSPUOQ4Lwf85Hbgm6+57FvKOAATm7+8rwF+HZ/o0sSBF3L+qPYSzL0YlxUbVDMup95aMwheZdJwQUTMo43OFG7ZVGA/XAzdUCl27RWMrVfHdQ1W6ebvPEWLhbYdWK1MYlg2NYJ+LTb4yA+Eh8i+phXthzp4vjsZV02oHlQGGLsG7Ysm9Lh0Y/2PlJJ+VHAPTnBA70eJqoLm+Kk8Cn9nNcsOxpC5rl1iobEXQ2Zc5t2donBUbxa/rshttZsmgU9uzjZAEbDZGjFqcYmQSSBp1rWwNWBcawtPKXkCqe5CL/cts1D2B+SZn1g=="
 }
