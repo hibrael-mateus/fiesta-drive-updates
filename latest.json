@@ -1,8 +1,8 @@
 {
-    "versionCode":  62,
-    "versionName":  "1.16.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.16.0/FiestaDrive-v1.16.0.apk",
-    "sha256":  "32D600098E896E14B8576B1CCEAF74A7B7C478DDD28B418E6C2AABF4B9538C6C",
+    "versionCode":  64,
+    "versionName":  "1.18.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.18.0/FiestaDrive-v1.18.0.apk",
+    "sha256":  "E1B16CCE5E96210D4CAF33F5BB36C9C376B11859F18ED94F4376C35B3F2FA480",
     "minSdk":  23,
-    "notes":  "Fundo preto com o emblema ST original. Rádio em tela própria: estação, busca, banda AM/FM e memórias, sem o fundo azul. Ajustes da central no launcher (Configurar \u003e Sistema): bipe, luz das teclas, freio de mão, silenciar e inverter câmera na ré. Tocando agora sem Not Provided."
+    "notes":  "Telefone em tela própria, preta com o ST: teclado, atender e desligar. Lista de aparelhos Bluetooth pareados, com botão para conectar, e busca de aparelho novo. Brilho da tela, volume ao ligar e música junto com a voz do GPS em Ajustes da central. Contatos continuam no app de fábrica."
 }
