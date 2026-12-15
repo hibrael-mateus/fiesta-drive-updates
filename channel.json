@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  64,
-    "versionName":  "1.18.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.18.0/FiestaDrive-v1.18.0.apk",
-    "sha256":  "E1B16CCE5E96210D4CAF33F5BB36C9C376B11859F18ED94F4376C35B3F2FA480",
+    "versionCode":  65,
+    "versionName":  "1.19.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.19.0/FiestaDrive-v1.19.0.apk",
+    "sha256":  "40635DC64344BCA5B0C82FF2D05553312E36F130F40353D2113DD442B551FB0D",
     "minSdk":  23,
-    "notes":  "Telefone em tela própria, preta com o ST: teclado, atender e desligar. Lista de aparelhos Bluetooth pareados, com botão para conectar, e busca de aparelho novo. Brilho da tela, volume ao ligar e música junto com a voz do GPS em Ajustes da central. Contatos continuam no app de fábrica.",
+    "notes":  "Ajustes da central em tela nova preta e vermelha, com abas Som, Tela, Sistema e Navegação. Cada ajuste tem botões menos e mais com o valor exato; segurar repete. Botão Ajustes de fábrica abre a tela azul. Painel rápido pela seta no topo da Home: Wi-Fi, ponto de acesso, limpeza rápida, Configurações, Fora da tela, brilho e volume. Navegação pode abrir ao ligar.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "nrO1pptVZBrGv4l8/gtx/4eyb/ptBFtXViMaNgZUXwL2rsyO3yQppGqFe7bljn9lQ0J2e6cqS4ZyvgC49efj0cc1uClHWQluSMXqB9NK5Fcjre32GSlMoQys3bQkScN7a7DaHnk2y+XFK5U7ojNdHOsHJGvKCstRDi8z2ZYG9R28oQt9n33BF+Qosktg67XI76UwNpo2iKsfhT1eE0B1IsaXnbp5QzFetARtklQl+eVbmr38ksCiIWYic28XGCjElm7j/qjLcc8XyZ2TSkoWYJGWrhhbNQUsDBOPGXZeddu8eoo+H+I/W/wphf2KFP7aYN4mCM7HYV/Ia7CMBzwT9Q=="
+    "signature":  "HvDA8rH6xSB60gm3BzpznwpVnWx938nflXQXLmqMLXYw4R9rk2o4Od3H5Y2GWGzV/mkQsmUXtXr72cWa1y31aJ+mzULQKBE6xGNp/AW+w1xxnfWMISD9YcCnY8ErLCRkkBe1jjex+H9cN8F6aLnDs0QmI75sk27c+vn2E14Ole5zp+gfyHOXkaH+C1SK/hSuyNR8m+d9Vc0WTf/jaISWzMUKaaUFk8xzd4DU3aJH1cCLK6NN/W0eAVCNO58iCIdaoouPdrHZ7txPlHuhfUSgbuIndniLLh+WofI9ukm0cThMI6vOpzicyJzh6GQdw2UpQqViFGShy70vf318R5X2cg=="
 }

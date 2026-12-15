@@ -1,8 +1,8 @@
 {
-    "versionCode":  64,
-    "versionName":  "1.18.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.18.0/FiestaDrive-v1.18.0.apk",
-    "sha256":  "E1B16CCE5E96210D4CAF33F5BB36C9C376B11859F18ED94F4376C35B3F2FA480",
+    "versionCode":  65,
+    "versionName":  "1.19.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.19.0/FiestaDrive-v1.19.0.apk",
+    "sha256":  "40635DC64344BCA5B0C82FF2D05553312E36F130F40353D2113DD442B551FB0D",
     "minSdk":  23,
-    "notes":  "Telefone em tela própria, preta com o ST: teclado, atender e desligar. Lista de aparelhos Bluetooth pareados, com botão para conectar, e busca de aparelho novo. Brilho da tela, volume ao ligar e música junto com a voz do GPS em Ajustes da central. Contatos continuam no app de fábrica."
+    "notes":  "Ajustes da central em tela nova preta e vermelha, com abas Som, Tela, Sistema e Navegação. Cada ajuste tem botões menos e mais com o valor exato; segurar repete. Botão Ajustes de fábrica abre a tela azul. Painel rápido pela seta no topo da Home: Wi-Fi, ponto de acesso, limpeza rápida, Configurações, Fora da tela, brilho e volume. Navegação pode abrir ao ligar."
 }
