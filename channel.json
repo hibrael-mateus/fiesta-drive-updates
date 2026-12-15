@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  65,
-    "versionName":  "1.19.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.19.0/FiestaDrive-v1.19.0.apk",
-    "sha256":  "40635DC64344BCA5B0C82FF2D05553312E36F130F40353D2113DD442B551FB0D",
+    "versionCode":  66,
+    "versionName":  "1.19.1",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.19.1/FiestaDrive-v1.19.1.apk",
+    "sha256":  "5D7B710AE1A02C1C957E98C565E6E1B7CD55C02CD1E1A4D49C05D51E75E940B0",
     "minSdk":  23,
-    "notes":  "Ajustes da central em tela nova preta e vermelha, com abas Som, Tela, Sistema e Navegação. Cada ajuste tem botões menos e mais com o valor exato; segurar repete. Botão Ajustes de fábrica abre a tela azul. Painel rápido pela seta no topo da Home: Wi-Fi, ponto de acesso, limpeza rápida, Configurações, Fora da tela, brilho e volume. Navegação pode abrir ao ligar.",
+    "notes":  "Ajustes da central ganhou as abas Mais, Informações e Fábrica, com atalhos para toda a tela azul. Nome Iluminação das teclas corrigido. Fora da tela volta com um toque. Arrastar do topo da Home abre o Painel rápido. O emblema ST segue a cor escolhida. Brilho automático saiu, pois a central não tem o sensor.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "HvDA8rH6xSB60gm3BzpznwpVnWx938nflXQXLmqMLXYw4R9rk2o4Od3H5Y2GWGzV/mkQsmUXtXr72cWa1y31aJ+mzULQKBE6xGNp/AW+w1xxnfWMISD9YcCnY8ErLCRkkBe1jjex+H9cN8F6aLnDs0QmI75sk27c+vn2E14Ole5zp+gfyHOXkaH+C1SK/hSuyNR8m+d9Vc0WTf/jaISWzMUKaaUFk8xzd4DU3aJH1cCLK6NN/W0eAVCNO58iCIdaoouPdrHZ7txPlHuhfUSgbuIndniLLh+WofI9ukm0cThMI6vOpzicyJzh6GQdw2UpQqViFGShy70vf318R5X2cg=="
+    "signature":  "wccOhm2j5Sbiscwz34B2Y4jDeLbXUjXvECru807GJ/jdeo7dFWKSVtzNTrhnWeGnXNIwgVgHMfSQtsyzx/Zcs0NdrKjwuLpmdaw4QlMldeZFx5XViGW12cMkv+wMp1nFzEYFaOjbzBZ323cA/UGp1WR8EoalhDBMT7Pp+K6guTVSWSoY/jL6UrQBsmvBBpyPLns8+mJGTHH6D98d4zjiJ6UTrlbWI3kA08tauwq3xdpPUi4L9jW/XwAG/qrezsubAvdug+LQEkIq2iy9jW5qvXh6JKbWwoXTJq3FPN0XHhFGc4f/OD/skBKO5imFAD1KNtcHAwxFmUjmyybpxU1ZzA=="
 }
