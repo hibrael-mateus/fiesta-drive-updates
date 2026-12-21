@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  66,
-    "versionName":  "1.19.1",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.19.1/FiestaDrive-v1.19.1.apk",
-    "sha256":  "5D7B710AE1A02C1C957E98C565E6E1B7CD55C02CD1E1A4D49C05D51E75E940B0",
+    "versionCode":  67,
+    "versionName":  "1.20.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.20.0/FiestaDrive-v1.20.0.apk",
+    "sha256":  "CB86D536893969BE82DF2FB7728E1CDDC14FE548ABD335B2CF72EE5363D7F00D",
     "minSdk":  23,
-    "notes":  "Ajustes da central ganhou as abas Mais, Informações e Fábrica, com atalhos para toda a tela azul. Nome Iluminação das teclas corrigido. Fora da tela volta com um toque. Arrastar do topo da Home abre o Painel rápido. O emblema ST segue a cor escolhida. Brilho automático saiu, pois a central não tem o sensor.",
+    "notes":  "Ícones exclusivos em todas as telas, inclusive nos apps da central. O azul saiu do launcher: tons neutros e 10 cores de destaque. Modo claro de verdade nas três Homes, nos menus e nos Ajustes da central. O tema Auto escurece das 18h às 6h. Botão Tema na Home. Cartão de música com Rádio e Música BT. Textos cortados corrigidos.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "wccOhm2j5Sbiscwz34B2Y4jDeLbXUjXvECru807GJ/jdeo7dFWKSVtzNTrhnWeGnXNIwgVgHMfSQtsyzx/Zcs0NdrKjwuLpmdaw4QlMldeZFx5XViGW12cMkv+wMp1nFzEYFaOjbzBZ323cA/UGp1WR8EoalhDBMT7Pp+K6guTVSWSoY/jL6UrQBsmvBBpyPLns8+mJGTHH6D98d4zjiJ6UTrlbWI3kA08tauwq3xdpPUi4L9jW/XwAG/qrezsubAvdug+LQEkIq2iy9jW5qvXh6JKbWwoXTJq3FPN0XHhFGc4f/OD/skBKO5imFAD1KNtcHAwxFmUjmyybpxU1ZzA=="
+    "signature":  "D1bhJPmOaWqUY2XZjToqiP9WLPqSTenwdzmtBl2Zx5riLfBPuYH4zmCIX8Xkc0aaC57di/EuDrzvQwXunR5kO2/ot1VrrH9iR0NCO/5BlRJIMBeKSFZJ4w4XEQl4Tj34bimp/HGAmuyOhtdgpKfwH2OF2YA3096TIUIsl/oxOkR594QF17c61bTiGrq2hJcowaEiZMe1m+n0oZ2boKbL8ibNlOjTHsYowuQtF7XFFRIgFi8hRktZKvhaYXurOztM32U0PJIX2NcISNRpi3S9yCZtomtgpL3hzFLtaWjEBophCwknPCexSaxtBjBM0065OConH/GeTfn3I99ninTs4Q=="
 }
