@@ -1,8 +1,8 @@
 {
-    "versionCode":  68,
-    "versionName":  "1.21.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.21.0/FiestaDrive-v1.21.0.apk",
-    "sha256":  "2E8532842290B9E0D2EEE851E9A16F77A04AB975A4A43CB0F01346EA853D6611",
+    "versionCode":  69,
+    "versionName":  "1.21.1",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.21.1/FiestaDrive-v1.21.1.apk",
+    "sha256":  "5F6FAD5537A28D6DB0CD949A1B6EA136F131D9AD9F17A870C4213D3B95057512",
     "minSdk":  23,
-    "notes":  "Ícones redesenhados: barra lateral cheia, em prata com degradê e detalhe na cor de destaque, e traço fino no centro, nos menus e nos apps da central. Ícone do carro novo, com as formas do New Fiesta. Telefone da Home com ícone de telefone. Tudo acompanha o modo claro, o modo escuro e as cores de destaque."
+    "notes":  "Ícones redesenhados: barra lateral cheia, em prata com degradê e detalhe na cor de destaque, e traço fino no centro, nos menus e nos apps da central. Ícone do carro novo, com as formas do New Fiesta. Volante da barra lateral também nos menus. Telefone da Home com ícone de telefone. Tudo acompanha o modo claro, o modo escuro e as cores de destaque."
 }
