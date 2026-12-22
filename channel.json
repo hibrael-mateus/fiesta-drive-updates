@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  67,
-    "versionName":  "1.20.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.20.0/FiestaDrive-v1.20.0.apk",
-    "sha256":  "CB86D536893969BE82DF2FB7728E1CDDC14FE548ABD335B2CF72EE5363D7F00D",
+    "versionCode":  68,
+    "versionName":  "1.21.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.21.0/FiestaDrive-v1.21.0.apk",
+    "sha256":  "2E8532842290B9E0D2EEE851E9A16F77A04AB975A4A43CB0F01346EA853D6611",
     "minSdk":  23,
-    "notes":  "Ícones exclusivos em todas as telas, inclusive nos apps da central. O azul saiu do launcher: tons neutros e 10 cores de destaque. Modo claro de verdade nas três Homes, nos menus e nos Ajustes da central. O tema Auto escurece das 18h às 6h. Botão Tema na Home. Cartão de música com Rádio e Música BT. Textos cortados corrigidos.",
+    "notes":  "Ícones redesenhados: barra lateral cheia, em prata com degradê e detalhe na cor de destaque, e traço fino no centro, nos menus e nos apps da central. Ícone do carro novo, com as formas do New Fiesta. Telefone da Home com ícone de telefone. Tudo acompanha o modo claro, o modo escuro e as cores de destaque.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "D1bhJPmOaWqUY2XZjToqiP9WLPqSTenwdzmtBl2Zx5riLfBPuYH4zmCIX8Xkc0aaC57di/EuDrzvQwXunR5kO2/ot1VrrH9iR0NCO/5BlRJIMBeKSFZJ4w4XEQl4Tj34bimp/HGAmuyOhtdgpKfwH2OF2YA3096TIUIsl/oxOkR594QF17c61bTiGrq2hJcowaEiZMe1m+n0oZ2boKbL8ibNlOjTHsYowuQtF7XFFRIgFi8hRktZKvhaYXurOztM32U0PJIX2NcISNRpi3S9yCZtomtgpL3hzFLtaWjEBophCwknPCexSaxtBjBM0065OConH/GeTfn3I99ninTs4Q=="
+    "signature":  "GaSYfZ0JrmFr+6WTBvJS0+lrAhebwbK1jmypUErkh1s95giSxdhbsoNxlEMyEPpTtR2caG7q8lfa9lQdjCuJyJRc7wVOr5wai3G/McLGIIcgZ1Gephblok9xIlbI88znRwUYCIkoylNgtqHpZ+Z7hdmR6ssTN8yIVbTUjbwUY6uEYpI4G1LbCgCPOnZbuZ4hsI/n663gA+q4lThyoLzFOiuRQTDGdiiNQkHxMpaYmK4sncHR8hBQtgC/D4zKmF0nA0rIUEDIpEYig5QnLJMHwPXkDFQbvVOEXWELplurxREaeNjflTcx+k+d9O3X/R5vODyU61Db/VbqFPV5L0OJ/g=="
 }
