@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  69,
-    "versionName":  "1.21.1",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.21.1/FiestaDrive-v1.21.1.apk",
-    "sha256":  "5F6FAD5537A28D6DB0CD949A1B6EA136F131D9AD9F17A870C4213D3B95057512",
+    "versionCode":  70,
+    "versionName":  "1.22.0",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.22.0/FiestaDrive-v1.22.0.apk",
+    "sha256":  "3F351ABA59AC9CEA66775B2B8169BE101712536F80B0E17E33F58955FAA5FA0C",
     "minSdk":  23,
-    "notes":  "Ícones redesenhados: barra lateral cheia, em prata com degradê e detalhe na cor de destaque, e traço fino no centro, nos menus e nos apps da central. Ícone do carro novo, com as formas do New Fiesta. Volante da barra lateral também nos menus. Telefone da Home com ícone de telefone. Tudo acompanha o modo claro, o modo escuro e as cores de destaque.",
+    "notes":  "Home Performance com sugestões pela hora do dia e faixa de apps recentes; o Android Auto continua fixo no primeiro cartão. Novo equalizador de 32 faixas, com perfis e reforço de grave em volume baixo. Começa desligado e não altera o equalizador da central. As sugestões podem ser desligadas em Configurar, Home e barra.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "x36UBylSDnU2o41XcM3vn6K6hRWQYRXCmFiIph+SSqp1f73zu5PKtRlA2t6oR86VVa7kme4QTI+ZxtmkvDKXfhyhhKD+Ztw5vCnq0p1PpdvXmTApUX87YZ8z5tUXV4ZBZPFq7v0E1vSdyByOkcbCGT8MOMy0p8JSYPGGIWJt1XsNzpj7DA6YC4/GQZNF5n0NWxdNhm4SL4mE+mzmN1ijgOrh/4C0FLprri9sksH+XiMH8wDPLK9uLjyIo5eLtnGoo4bFiVxZGaOPVrqRwPThWor2FoCCCIsL5luvImeFgOv/gEPFwAV62ochK3BvoihdxUBYC4u6h2MBnQRJ9QfHOw=="
+    "signature":  "lN2S4PF6UNb2I5PkXQ1rXi5VQg+W0JGNQuBSmlG7I4FFIYlHuRWIwzvzsIaHS+y9cWKO8+2l2QvidD7tVGaT25QivnEBy6okuggYbz1EG7UIAVvm0IxSlTMEr9pqP2KkEZeiTOa3NM6lR1GF0m7LU9jOJBFpBKobeLiXSxeHAUAfpHx24rDI8Ou3DSzacYGPqgYCZ+Tl6lZy6NA5npmT45gKUmVC/l0J1EwqprxdVNVAYkQrUKdWq1/q53f2b0lkkvEAxr5MuLCcsQUsVBgZCqmzLPLUNLngEz6a9cczEtlWHKNDZa25r/DOeF1AQP4+0vHPrE1CHDJxHjNYWAVBnQ=="
 }
