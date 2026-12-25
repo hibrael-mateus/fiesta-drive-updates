@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  71,
-    "versionName":  "1.22.1",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.22.1/FiestaDrive-v1.22.1.apk",
-    "sha256":  "5B113402DFF305EC27F5546E73FEF773029E79DD3591722E442586A406700CC0",
+    "versionCode":  72,
+    "versionName":  "1.22.2",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.22.2/FiestaDrive-v1.22.2.apk",
+    "sha256":  "A2634713364826DA0FC49A58FD77982B22F1FE1130B5611D9F6E2B5BF4591969",
     "minSdk":  23,
-    "notes":  "O rádio agora aparece em Tocando agora, com a estação e botões para buscar outra. O botão do meio abre a tela do Rádio. Texto que aparecia cortado em Home e barra corrigido. Aviso do equalizador atualizado: testado com o rádio da central.",
+    "notes":  "O Android Auto e o ZLINK agora usam o símbolo do Android Auto em todas as telas, nas cores do Fiesta Drive.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "ABBCk6aZEANPSrldmQatkIDCBQdkeysVc1GcT1BU1P6ZrX7oc8IWDuaFBQCzjwh9TnZxoECjd2LPvCCAw219AYB0Aqek7OPiKBNJIVYc84w0tcZfyEHNOr9WFi/22NDyP1/MBDuKnmWkdN976KsPy6Ni7K+rNg+AGJ4edUfcp+wMaX1KsKO3wobYz9FCbk6gqPmtX7OXkoH00St8+5yTbsr1i+RX5CvohSkyFuJv/NJMlVe7JAN/RNTBgTbgG2/jDA/aTrjZizkG/G5iHIN4vyITxNz1aZL6s1G6VeZuDaO7xq7VL4KPZOHPl7I4nBi3sJTV0SXdjBIs5VHBxbCpWg=="
+    "signature":  "AR+qGehyDF7zmL2zmlLh6TsXgbVyK232Q2AtGiy10WknzKhyeeogSYLqvGtKbe9gq2TMsSRYMDCYjkdzSejJl7ZpS7na+1QGnHGNJYYdZ6UXrhhpyLGYUyKG6hSTlvhgoK+KHQKkoSOtHl6nQ08bMuXugje9RHj6FzR4zkDBTv4j0n4phUfIB4qirMUGSiICj2Z6BFRDxbtqMo2bc4/vjg6hUV/rQV1N6TiiLEalgQlkH8HLLfjG5XPhkTG4JO+xwZEBIed00+3TlW8r8BcBxLyo/ZvuA4tAiPYheR0cDtYdo2vxeD9JRxlSnruBgNeycwCEUPp3p5KZvGb5nU/Z4Q=="
 }
