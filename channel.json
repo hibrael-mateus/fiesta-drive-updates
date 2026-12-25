@@ -1,12 +1,12 @@
 {
     "channel":  "public",
-    "versionCode":  70,
-    "versionName":  "1.22.0",
-    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.22.0/FiestaDrive-v1.22.0.apk",
-    "sha256":  "3F351ABA59AC9CEA66775B2B8169BE101712536F80B0E17E33F58955FAA5FA0C",
+    "versionCode":  71,
+    "versionName":  "1.22.1",
+    "apkUrl":  "https://github.com/hibrael-mateus/fiesta-drive-updates/releases/download/v1.22.1/FiestaDrive-v1.22.1.apk",
+    "sha256":  "5B113402DFF305EC27F5546E73FEF773029E79DD3591722E442586A406700CC0",
     "minSdk":  23,
-    "notes":  "Home Performance com sugestões pela hora do dia e faixa de apps recentes; o Android Auto continua fixo no primeiro cartão. Novo equalizador de 32 faixas, com perfis e reforço de grave em volume baixo. Começa desligado e não altera o equalizador da central. As sugestões podem ser desligadas em Configurar, Home e barra.",
+    "notes":  "O rádio agora aparece em Tocando agora, com a estação e botões para buscar outra. O botão do meio abre a tela do Rádio. Texto que aparecia cortado em Home e barra corrigido. Aviso do equalizador atualizado: testado com o rádio da central.",
     "validation":  "validated",
     "signatureAlgorithm":  "SHA256withRSA",
-    "signature":  "lN2S4PF6UNb2I5PkXQ1rXi5VQg+W0JGNQuBSmlG7I4FFIYlHuRWIwzvzsIaHS+y9cWKO8+2l2QvidD7tVGaT25QivnEBy6okuggYbz1EG7UIAVvm0IxSlTMEr9pqP2KkEZeiTOa3NM6lR1GF0m7LU9jOJBFpBKobeLiXSxeHAUAfpHx24rDI8Ou3DSzacYGPqgYCZ+Tl6lZy6NA5npmT45gKUmVC/l0J1EwqprxdVNVAYkQrUKdWq1/q53f2b0lkkvEAxr5MuLCcsQUsVBgZCqmzLPLUNLngEz6a9cczEtlWHKNDZa25r/DOeF1AQP4+0vHPrE1CHDJxHjNYWAVBnQ=="
+    "signature":  "ABBCk6aZEANPSrldmQatkIDCBQdkeysVc1GcT1BU1P6ZrX7oc8IWDuaFBQCzjwh9TnZxoECjd2LPvCCAw219AYB0Aqek7OPiKBNJIVYc84w0tcZfyEHNOr9WFi/22NDyP1/MBDuKnmWkdN976KsPy6Ni7K+rNg+AGJ4edUfcp+wMaX1KsKO3wobYz9FCbk6gqPmtX7OXkoH00St8+5yTbsr1i+RX5CvohSkyFuJv/NJMlVe7JAN/RNTBgTbgG2/jDA/aTrjZizkG/G5iHIN4vyITxNz1aZL6s1G6VeZuDaO7xq7VL4KPZOHPl7I4nBi3sJTV0SXdjBIs5VHBxbCpWg=="
 }
